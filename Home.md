@@ -1,0 +1,3 @@
+# Bienvenidos a la Wiki de Control-Distribuido!
+
+Control Distribuido es un proyecto...
